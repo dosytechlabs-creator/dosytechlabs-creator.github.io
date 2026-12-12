@@ -54,11 +54,9 @@ You can change your choice at any time on the game's Settings screen. Not allowi
 
 How Google uses this data: <https://www.google.com/policies/privacy/partners/>
 
-## 3. Updates and new content: GitHub
+## 3. Internet connection
 
-When it starts, the game reads a file hosted on GitHub to check for a new version, game settings, announcements or new cities, and downloads new content from there if there is any. As with any internet connection, GitHub can see your IP address and technical details such as the time of the request. We do not add your prosecutor name, progress or any other game information to these requests.
-
-GitHub's privacy statement: <https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>
+The game connects to the internet for updates, new chapters, announcements and the current text of this policy. As with any internet connection, our hosting provider can see your IP address and technical details such as the time of the request. We do not add your prosecutor name, progress or any other game information to these requests.
 
 ## 4. Notifications
 
@@ -75,14 +73,14 @@ Data is collected automatically when you use the game. Under the Turkish Persona
 
 ## 6. Sharing of data
 
-We do not sell your personal data. Data is processed only by the services described above (Google AdMob and GitHub). These companies may process data on servers outside your country.
+We do not sell your personal data. Data is processed only by the services described above (Google AdMob and our hosting provider). These companies may process data on servers outside your country.
 
 If you email us, we use your address and message only to reply to you.
 
 ## 7. Retention and deletion
 
 - **Information on your phone** stays there until you delete it. It is deleted when you uninstall the game or clear the game's data in your phone's settings. We have no copy, so we cannot restore it.
-- **Data collected by Google and GitHub** is kept according to those companies' own retention periods.
+- **Data collected by Google and our hosting provider** is kept according to those companies' own retention periods.
 - **Emails you send us** are deleted no later than 12 months after your request is resolved. You can ask us to delete them sooner.
 
 ## 8. Your choices
@@ -96,7 +94,7 @@ If you email us, we use your address and message only to reply to you.
 
 Depending on where you live, you may have the right to ask whether your data is processed, to access, correct or delete it, and to object to its processing. In Türkiye these rights are set out in Article 11 of KVKK. Write to dosytechlabs@gmail.com and we will reply within 30 days. You may also complain to your local data protection authority.
 
-Because ad and connection data goes directly to Google and GitHub, you may also need to contact them about that data.
+Because ad data goes directly to Google, you may also need to contact Google about that data.
 
 ## 10. Age
 

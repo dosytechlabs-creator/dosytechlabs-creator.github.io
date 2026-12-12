@@ -54,11 +54,9 @@ Kararını oyundaki Ayarlar ekranından istediğin zaman değiştirebilirsin. İ
 
 Google'ın bu verileri nasıl kullandığı: <https://www.google.com/policies/privacy/partners/>
 
-## 3. Güncelleme ve yeni içerik: GitHub
+## 3. İnternet bağlantısı
 
-Oyun açılırken yeni sürüm, oyun ayarı, duyuru ya da yeni şehir olup olmadığını GitHub'daki bir dosyadan okur; yeni içerik varsa oradan indirir. Her internet bağlantısında olduğu gibi GitHub, IP adresini ve isteğin zamanı gibi teknik bilgileri görebilir. Bu isteklere savcı adını, ilerlemeni ya da başka bir oyun bilgini eklemeyiz.
-
-GitHub'ın gizlilik bildirimi: <https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>
+Oyun; güncellemeler, yeni bölümler, duyurular ve bu politikanın güncel metni için internete bağlanır. Bu sırada barındırma hizmeti sağlayıcımız, her internet bağlantısında olduğu gibi IP adresini ve isteğin zamanı gibi teknik bilgileri görebilir. Bu isteklere savcı adını, ilerlemeni ya da başka bir oyun bilgini eklemeyiz.
 
 ## 4. Bildirimler
 
@@ -75,14 +73,14 @@ Veriler, oyunu kullandığında otomatik yolla toplanır. 6698 sayılı Kişisel
 
 ## 6. Verilerin paylaşılması
 
-Kişisel verilerini satmayız. Veriler yalnızca yukarıda anlatılan hizmetler (Google AdMob ve GitHub) tarafından işlenir. Bu şirketler verileri Türkiye dışındaki sunucularda işleyebilir.
+Kişisel verilerini satmayız. Veriler yalnızca yukarıda anlatılan hizmetler (Google AdMob ve barındırma hizmeti sağlayıcımız) tarafından işlenir. Bu şirketler verileri Türkiye dışındaki sunucularda işleyebilir.
 
 Bize e-posta yazarsan adresini ve mesajını yalnızca sana cevap vermek için kullanırız.
 
 ## 7. Saklama ve silme
 
 - **Telefonundaki bilgiler**, sen silene kadar kalır. Oyunu kaldırdığında ya da telefonunun ayarlarından oyunun verilerini temizlediğinde silinir. Bizde kopyası olmadığı için geri getiremeyiz.
-- **Google ve GitHub'ın topladığı veriler** bu şirketlerin kendi sürelerine göre saklanır.
+- **Google'ın ve barındırma hizmeti sağlayıcımızın topladığı veriler** bu şirketlerin kendi sürelerine göre saklanır.
 - **Bize yazdığın e-postalar**, talebin sonuçlanınca en geç 12 ay içinde silinir. Daha önce silinmesini isteyebilirsin.
 
 ## 8. Seçeneklerin
@@ -96,7 +94,7 @@ Bize e-posta yazarsan adresini ve mesajını yalnızca sana cevap vermek için k
 
 KVKK'nın 11. maddesine göre verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme ve işlemeye itiraz etme gibi hakların vardır. Talebini dosytechlabs@gmail.com adresine yazabilirsin; en geç 30 gün içinde cevaplarız. Cevabı yeterli bulmazsan Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsin.
 
-Reklam ve bağlantı verileri doğrudan Google ve GitHub'a gittiği için bu verilerle ilgili talebini onlara da iletmen gerekebilir.
+Reklam verileri doğrudan Google'a gittiği için bu verilerle ilgili talebini Google'a da iletmen gerekebilir.
 
 ## 10. Yaş
 
