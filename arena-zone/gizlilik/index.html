@@ -117,16 +117,17 @@
   <li>oda ve davet bilgileri ile günlük kullanım sayıları,</li>
   <li>IP adresiniz ve bağlantı bilgileriniz,</li>
   <li>bildirimle davet almayı açtıysanız cihazınızın bildirim adresi,</li>
-  <li>hakkınızda yapılan veya sizin yaptığınız şikâyetlerin nedeni ve tarihi.</li>
+  <li>hakkınızda yapılan veya sizin yaptığınız şikâyetlerin nedeni ve tarihi; yazılı sohbet şikâyet edildiyse şikâyet edilen kişinin o odadaki son mesajları.</li>
 </ul>
 
 <p>Yarış, oyuncuların cihazları arasında doğrudan kurulan şifreli bir bağlantıyla yürür. Bu nedenle IP adresiniz aynı odadaki oyuncuların cihazlarına iletilir ve teknik bilgisi olan bir oyuncu tarafından görülebilir. Doğrudan bağlantı kurulamazsa veriler, içeriğini okuyamayan bir aktarma sunucusundan geçer.</p>
 
 <p>Sesli konuşma başlangıçta kapalıdır ve yalnızca karşılıklı arkadaş olduğunuz oyuncularla çalışır. Mikrofon, siz konuşma düğmesine basıp izin verdiğinizde açılır; konuşmayı kapattığınızda, yarıştan çıktığınızda veya Oyun arka plana geçtiğinde kapanır. Sesiniz yalnızca o andaki arkadaşlarınıza iletilir; kaydedilmez ve saklanmaz. Mikrofon izni vermeden de online yarışabilirsiniz.</p>
+<p>Oda sohbetindeki mesajlar yalnızca odadaki oyuncuların cihazlarına iletilir; serbest yazı yalnızca karşılıklı arkadaşlar arasında çalışır. Mesajlar sunucularımızda saklanmaz, cihazınızda yalnızca oda sürdüğü sürece tutulur. Bir oyuncuyu şikâyet ettiğinizde, o oyuncunun son mesajları incelenmek üzere cihazınızdan bize iletilir.</p>
 
 <h2>5. Bildirimler</h2>
 
-<p>İzin vermeniz hâlinde Oyun; yeni içerik ve duyurular gibi konularda bildirim gösterir. Bildirimlerin metni ve zamanı, Oyun açıldığında indirilen ayarlarla birlikte gelir; bildirim cihazınızda oluşturulur ve bu amaçla herhangi bir sunucuya veri aktarılmaz. Bildirim iznini Oyun’un veya cihazınızın ayarlarından dilediğiniz zaman kaldırabilirsiniz.</p>
+<p>İzin vermeniz hâlinde Oyun; yeni içerik ve duyurular gibi konularda bildirim gösterir. Planlı bildirimlerin metni ve zamanı Oyun açıldığında indirilen ayarlarla gelir ve bildirim cihazınızda oluşturulur. Android’de anlık duyurular Google’ın bildirim hizmeti (Firebase Cloud Messaging) ile gönderilir; bunun için izin vermenizle birlikte cihazınıza bir bildirim adresi oluşturulur ve dil tercihinizle birlikte Google’a iletilir. Bildirimi Oyun’un ayarlarından kapattığınızda bu adres silinir. Bildirim iznini Oyun’un veya cihazınızın ayarlarından dilediğiniz zaman kaldırabilirsiniz.</p>
 
 <h2>6. İşlemenin hukuki sebepleri</h2>
 
@@ -150,7 +151,7 @@
   <li>Reklam hizmeti sağlayıcısı (Google): reklamların sunulması ve ölçülmesi,</li>
   <li>Platform sağlayıcısı (cihazınıza göre Google veya Apple): satın alma işlemleri ve oyun kaydının hesabınızda yedeklenmesi,</li>
   <li>Barındırma hizmeti sağlayıcımız: metinlerin, ayarların ve oyun içeriklerinin sunulması,</li>
-  <li>Google (Firebase): online hesabın, arkadaş listesinin ve davet bildirimlerinin sunulması,</li>
+  <li>Google (Firebase): online hesabın, arkadaş listesinin, davet bildirimlerinin ve anlık duyuruların sunulması,</li>
   <li>Cloudflare: oyuncuların buluşturulması ve doğrudan bağlantı kurulamadığında verilerin aktarılması.</li>
 </ul>
 
